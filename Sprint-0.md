@@ -23,11 +23,14 @@ Sprint #0
 
 ---
 
-## Tareas asignadas y realizadas  
-- Revisión del proyecto , depuración y puesta a punto aclarando el mvp en el Readme.
-- Realización diagrama de ER.
-- Realización diagrama de clases.
-- Registro en wiki. 
+## Tareas asignadas y realizadas
+- Creación del repositorio, kanban con milestone e issues (Diván, Guillermo).  
+- Revisión del proyecto , depuración y puesta a punto aclarando el mvp en el Readme (Grupal).
+- Redacción del IEEE830 (Galiño, Álvaro).
+- Realización diagrama de ER (Natale, Gabriel).
+- Realización diagrama de clases (Bruvera, Melina & Diván, Guillermo).
+- Registro en wiki (Romero, Joaquín).
+- Correcciones a los documentos (Grupal). 
 
 
 
