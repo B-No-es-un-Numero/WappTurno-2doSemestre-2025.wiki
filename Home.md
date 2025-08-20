@@ -1,4 +1,4 @@
-# ¡Bienvenidos a la Wiki de WappTurno-2doSemestre-2025!
+# ¡Bienvenidos a la Wiki de WappTurno!
 
 Esta es la wiki oficial del proyecto para proyecto integrador. Aquí encontrarán todos los acuerdos, y avances que vamos logrando en cada sprint.
 
