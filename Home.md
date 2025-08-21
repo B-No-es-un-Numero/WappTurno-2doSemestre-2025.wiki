@@ -1,6 +1,7 @@
 # ¡Bienvenidos a la Wiki de WappTurno!
 
 Esta es la wiki oficial del proyecto para proyecto integrador. Aquí encontrarán todos los acuerdos, y avances que vamos logrando en cada sprint.
+Para ver los requerimientos del proyecto, [acceder al IEEE830](https://docs.google.com/document/d/1nQULRTSeTqdOdFJPeS4zNBmaPzY_FENZ/edit?usp=drive_link&ouid=106423606528450084289&rtpof=true&sd=true).
 
 ---
 
