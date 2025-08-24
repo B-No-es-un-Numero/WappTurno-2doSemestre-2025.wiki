@@ -32,5 +32,6 @@ Sprint #0
 - Registro en wiki (Romero, Joaquín).
 - Correcciones a los documentos (Grupal). 
 
-
+## Presentación de cierre del Sprint 0
+[Disponible aquí](https://drive.google.com/file/d/1AunLWH8LG6yoPAKjHSTG-xpmAKSDXqTe/view?usp=drive_link), comprimida en Documents del proyecto o en anexo del IEEE830.
 
