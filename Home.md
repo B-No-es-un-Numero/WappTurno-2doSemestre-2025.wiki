@@ -12,4 +12,5 @@ El objetivo es crear una aplicación para la gestión de turnos médicos.
 
 ### **Avances del proyecto**
 
-[Ver los detalles del Sprint 0](Sprint-0)
+ - [Ver los detalles del Sprint 0](Sprint-0)
+ - [Ver los detalles del Sprint 1](https://github.com/Grupo-B-Proyecto-Integrador-I/WappTurno-2doSemestre-2025/wiki/Sprint-1)
