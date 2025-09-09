@@ -1,6 +1,6 @@
 Sprint #0
 
-# Sprint 0 - Primera reunión de equipo  
+# Sprint 0 - Planning 
 
 📅 **Fecha:** 15/08/2025  
 👥 **Participantes:** Equipo completo  
