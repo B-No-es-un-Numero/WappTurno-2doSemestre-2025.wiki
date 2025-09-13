@@ -26,10 +26,28 @@ Sprint #1
 
 ---
 
+## Registros de dailies de la sprint:
+- 05/09/2025  _Diván, Guillermo_ . BACKEND: Creación del entorno virtual de backend, scripts y conexión a db. Creación del .env y .gitignore. Actualización del programa iniciado el semestre anterior, modularizando y determinando patrón de arquitectura DAO, tal como se plantea en el módulo 5 de Fullstack. Desarrollo inicial de métodos en User_service y solamente register en User_DAO. 
+
+- 06/09/2025 _Diván, Guillermo_ . BACKEND: Modificaciones en la conexión a db.
+
+- 09/09/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificaciones solicitadas en IEEE830 y Readme.
+
+- 11/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de redirecciones, agregado de imágenes "work in progress", corrección de menúes. Trabajo conjunto con Romero y Galiño. DOCUMENTACIÓN: Agregado de modelo relacional y script actualizado. Kanban: modificación de milestones de acuerdo a lo solicitado. BACKEND: Modificaciones de User_service y menú referentes a métodos de solo admin. Trabajo conjunto con Bruvera.
+
+- 13/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de carga de imágenes y redimensión de "work in progress". Trabajo conjunto con Galiño. BACKEND: Modificación a cierre en métodos get, corrección de bug en update user. Trabajo conjunto con Natale. DOCUMENTACIÓN: Puesta a punto de readme (backend), issues del kanban, wiki (aporte en dailies de acuerdo a lo solicitado).
+
+
+
+
+
+---
+
 ## Tareas asignadas y realizadas
-- Creación de milestone e issues (Diván, Guillermo).
-- Registro del sprint 1 en wiki (Diván, Guillermo).
-- Desarrollo de las pantallas de frontend (Romero, Joaquín & Galiño, Álvaro).
-- Desarrollo de CRUD de usuario y conexión de backend con mysql (Diván, Guillermo & Bruvera, Melina).
-- Registro de scripts necesarios (Natale, Gabriel).
-- Correcciones a los documentos presentados en el sprint 0 (Grupal).
+- Creación de milestone e issues (Diván).
+- Registro del sprint 1 en wiki (Diván).
+- Regostro de dailies y gestión de github (Grupal, cada cual su aporte).
+- Desarrollo de las pantallas de frontend (Romero, Galiño & Diván).
+- Desarrollo de CRUD de usuario y conexión de backend con mysql (Diván, Bruvera & Natale).
+- Registro de scripts necesarios (Diván).
+- Correcciones a los documentos presentados en el sprint 0 (Romero, Diván & Bruvera).
