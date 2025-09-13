@@ -12,6 +12,7 @@ Sprint #1
   - Recepción de los requerimientos específicos del módulo Fullstack.
   - División de tareas, tanto de frontend como de backend.
   - Clarificación de cantidad de pantallas para frontend.
+  - Recepción de correcciones a sprint 0.
 
 - Herramientas utilizadas:
   - **GitHub** → repositorio y kanban del proyecto
