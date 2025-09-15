@@ -56,10 +56,18 @@ Creación de componente navbar y sus respectivos links para redirección de pág
              _Bruvera, Melina_ . PLANIFICACIÓN DE SPRINT: Modificación del documento de planificación de historias de usuario. Modificación de las tareas antes creadas con su historia de usuario y criterios de aceptación. Modificación de readme con información tecnica util de frontend.
                                   
 
+---
 
+## Sprint Review
+ * Durante este sprint se completaron los objetivos planificados: desde backend, se logró prontamente la conexión a la base de datos y se avanzó en el desarrollo del módulo de gestión de usuarios (registro, login, modificación, búsquedas de uno o varios usuarios, eliminación lógica y física) acercándonos a un patrón de arquitectura DAO, facilitando la organización en futuros sprints. 
+ * Desde el frontend, se desarrollaron con las tecnologías señaladas las pantallas previstas: contact, services, my_appointments, new_appointment, mientras que a las restantes se las estableció como “in progress”.
+ * Se realizaron pruebas de flujo en frontend y de los distintos métodos (tanto happy path como corner cases más usuales) en backend. Se validó que las características entregadas cumplieran con los criterios de aceptación explicitados.
+ * Se recibieron correcciones del sprint 0 y se realizaron los cambios solicitados. Quedaron pendientes respuestas en cuanto a diagramas y organización por parte de los stakeholders (docentes) para correcciones más específicas.
+ * En general, el sprint mostró progreso consistente y alineado con la hoja de ruta del proyecto.
 
-
-
+## Sprint Retrospective
+ * El equipo identificó que la comunicación interna y la coordinación entre desarrolladores funcionaron de manera efectiva, lo que agilizó la resolución de imprevistos. Sin embargo, se detectó que la falta de criterios de aceptación sólidos puede comprometer el resultado final en algunos casos.
+ * En cuanto al manejo de ramas, se detectaron algunas irregularidades menores (por acostumbramiento de los desarrolladores al trabajar en otros repositorios con develop marcada como rama default), y se propuso colectivamente atender más conscientemente durante los merge.
 
 ---
 
