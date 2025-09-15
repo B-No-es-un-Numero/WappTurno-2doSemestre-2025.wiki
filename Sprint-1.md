@@ -34,6 +34,8 @@ Sprint #1
 
 - 09/09/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificaciones solicitadas en IEEE830 y Readme.
 
+-10/09/2025 _Galiño, Alvaro_ . FRONTEND: Creación de páginas "Services", "Appointment" y "New-Appointment". Implementación de tarjetas para cada servicio con descripcion e imagenes y los enlaces para redirigir a ellas. Se mejoró la estructura de las tarjetas en services.html para incluir un despliegue de información detallada por cada servicio. Se renombró la carpeta assests a assets y se corrigieron las rutas en los archivos HTML.
+
 - 11/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de redirecciones, agregado de imágenes "work in progress", corrección de menúes. Trabajo conjunto con Romero y Galiño. DOCUMENTACIÓN: Agregado de modelo relacional y script actualizado. Kanban: modificación de milestones de acuerdo a lo solicitado. BACKEND: Modificaciones de User_service y menú referentes a métodos de solo admin. Trabajo conjunto con Bruvera.
 
 - 13/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de carga de imágenes y redimensión de "work in progress". Trabajo conjunto con Galiño. BACKEND: Modificación a cierre en métodos get, corrección de bug en update user. Trabajo conjunto con Natale. DOCUMENTACIÓN: Puesta a punto de readme (backend), issues del kanban, wiki (aporte en dailies de acuerdo a lo solicitado).
