@@ -48,6 +48,8 @@ Creación de componente navbar y sus respectivos links para redirección de pág
 
 - 11/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de redirecciones, agregado de imágenes "work in progress", corrección de menúes. Trabajo conjunto con Romero y Galiño. DOCUMENTACIÓN: Agregado de modelo relacional y script actualizado. Kanban: modificación de milestones de acuerdo a lo solicitado. BACKEND: Modificaciones de User_service y menú referentes a métodos de solo admin. Trabajo conjunto con Bruvera.
 
+- 12/09/2025 _Natale, Gabriel_ . BACKEND: Creación de metodos get_user_by_id y get_all_users_by_role en USER_DAO.py. 
+
 - 13/09/2025 _Diván, Guillermo_ . FRONTEND: Corrección de carga de imágenes y redimensión de "work in progress". Trabajo conjunto con Galiño. BACKEND: Modificación a cierre en métodos get, corrección de bug en update user. Trabajo conjunto con Natale. DOCUMENTACIÓN: Puesta a punto de readme (backend), issues del kanban, wiki (aporte en dailies de acuerdo a lo solicitado).
              _Bruvera, Melina_ . PLANIFICACIÓN DE SPRINT: Modificación del documento de planificación de historias de usuario. Modificación de las tareas antes creadas con su historia de usuario y criterios de aceptación. Modificación de readme con información tecnica util de frontend.
                                   
