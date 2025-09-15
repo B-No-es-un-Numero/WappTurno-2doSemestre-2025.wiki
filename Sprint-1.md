@@ -39,7 +39,9 @@ Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL
 
 - 08/09 _Romero, Joaquín_ . FRONTEND: Instalación y uso de Bootstrap para el uso de componentes.
 Creación de la pagina Home y la página contacto.
-Creación de componente navbar y sus respectivos links para redirección de páginas. 
+Creación de componente navbar y sus respectivos links para redirección de páginas.
+
+- 08/09 _Romero, Joaquín_ . Mejora visual home, sección para acceso a la página de registro y de login. 
 
 - 09/09/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificaciones solicitadas en IEEE830 y Readme.
              _Bruvera, Melina_ . BACKEND: creación de métodos de get_user_by_email, get_all_users, get_all_doctor, update_user, disable_account. Modificación de archivo Menu.py y User_service para poder utilizar correctamente los métodos.
