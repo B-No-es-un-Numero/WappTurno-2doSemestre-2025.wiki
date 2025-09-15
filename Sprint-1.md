@@ -37,6 +37,10 @@ Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL
 
 - 06/09/2025 _Diván, Guillermo_ . BACKEND: Modificaciones en la conexión a db.
 
+- 08/09 _ Romero, Joaquín_ . FRONTEND: Instalación y uso de Bootstrap para el uso de componentes.
+Creación de la pagina Home y la página contacto.
+Creación de componente navbar y sus respectivos links para redirección de páginas. 
+
 - 09/09/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificaciones solicitadas en IEEE830 y Readme.
              _Bruvera, Melina_ . BACKEND: creación de métodos de get_user_by_email, get_all_users, get_all_doctor, update_user, disable_account. Modificación de archivo Menu.py y User_service para poder utilizar correctamente los métodos.
 
@@ -59,7 +63,7 @@ Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL
 - Creación de milestone e issues (Diván).
 - Registro del sprint 1 en wiki (Diván).
 - Creación de planilla de historia de usuario.
-- Regostro de dailies y gestión de github (Grupal, cada cual su aporte).
+- Registro de dailies y gestión de github (Grupal, cada cual su aporte).
 - Desarrollo de las pantallas de frontend (Romero, Galiño & Diván).
 - Desarrollo de CRUD de usuario y conexión de backend con mysql (Diván, Bruvera & Natale).
 - Registro de scripts necesarios (Diván).
