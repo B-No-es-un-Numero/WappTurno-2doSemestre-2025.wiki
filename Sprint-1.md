@@ -37,7 +37,7 @@ Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL
 
 - 06/09/2025 _Diván, Guillermo_ . BACKEND: Modificaciones en la conexión a db.
 
-- 08/09 _ Romero, Joaquín_ . FRONTEND: Instalación y uso de Bootstrap para el uso de componentes.
+- 08/09 _Romero, Joaquín_ . FRONTEND: Instalación y uso de Bootstrap para el uso de componentes.
 Creación de la pagina Home y la página contacto.
 Creación de componente navbar y sus respectivos links para redirección de páginas. 
 
