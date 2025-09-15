@@ -27,6 +27,11 @@ Sprint #1
 
 ---
 
+## Historias de usuario:
+Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL8lH/edit?usp=sharing&ouid=117219416240947268361&rtpof=true&sd=true
+
+---
+
 ## Registros de dailies de la sprint:
 - 05/09/2025  _Diván, Guillermo_ . BACKEND: Creación del entorno virtual de backend, scripts y conexión a db. Creación del .env y .gitignore. Actualización del programa iniciado el semestre anterior, modularizando y determinando patrón de arquitectura DAO, tal como se plantea en el módulo 5 de Fullstack. Desarrollo inicial de métodos en User_service y solamente register en User_DAO. 
 
@@ -53,6 +58,7 @@ Sprint #1
 ## Tareas asignadas y realizadas
 - Creación de milestone e issues (Diván).
 - Registro del sprint 1 en wiki (Diván).
+- Creación de planilla de historia de usuario.
 - Regostro de dailies y gestión de github (Grupal, cada cual su aporte).
 - Desarrollo de las pantallas de frontend (Romero, Galiño & Diván).
 - Desarrollo de CRUD de usuario y conexión de backend con mysql (Diván, Bruvera & Natale).
