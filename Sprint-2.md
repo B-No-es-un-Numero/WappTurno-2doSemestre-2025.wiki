@@ -1,0 +1,52 @@
+Sprint #2
+
+# Sprint 2
+📅 **Fecha:** 01/10/2025 - Sprint planning
+👥 **Participantes:** Equipo completo
+🕒 **Duración:** 30 minutos
+
+---
+
+## Temas tratados  
+- Temas tratados
+  - Recepción de los requerimientos específicos del módulo Fullstack.
+  - División de tareas, tanto de frontend como de backend.
+  - Clarificación de cantidad de pantallas para frontend.
+  - Recepción de correcciones a sprint 1 (03/10/2025).
+
+- Herramientas utilizadas:
+  - **GitHub** → repositorio y kanban del proyecto
+  - **Google meet** → reunión virtual
+  - **Whatsapp** -> emulación de daily meetings
+  - **Google docs** -> Backlog
+
+---
+
+## Acuerdos  
+- Algunos integrantes decidieron cambiar de rol (pasar de backend a frontend y viceversa), otros tomaron tareas de ambos o se abocaron más fuertemente a uno, según preferencia.
+- Se acordó mantener commits con contenido y pie optativos, siendo obligatorio mantener la estructura "acción/número-de-issue_descripción-breve", donde "acción" puede ser, esencialmente, feature o fix.
+
+---
+
+## Historias de usuario:
+Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL8lH/edit?gid=38303023#gid=38303023
+
+---
+
+## Registros de dailies de la sprint:
+- 03/10/2025  _Bruvera, Melina_ . SCRUM: Gestión de tareas, backlog y kanban.
+_Diván, Guillermo_ . BACKEND: Actualización de DER, Modelo Relacional y Diagrama de Clases al estado actual (entrega MVP). Generación de Script de creación de base de datos e inserción de Medical_consultations (tomado como enum, representan qué tipo de práctica se da en el turno, ej: atención de urgencia, consulta ambulatoria, radiografía, laboratorio, etc). División en carpetas "Models", "Services", "DAO" y "Presentation". Creación del .env template. SCRUM: Actualización de wiki, backlog y kanban.
+
+
+---
+
+## Sprint Review
+
+
+## Sprint Retrospective
+
+
+---
+
+## Tareas asignadas y realizadas
+
