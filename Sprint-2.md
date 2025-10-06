@@ -30,7 +30,7 @@ Sprint #2
 ---
 
 ## Historias de usuario (sprint backlog):
-Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL8lH/edit?gid=38303023#gid=38303023
+[Documento](https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL8lH/edit?gid=38303023#gid=38303023)
 
 ---
 
@@ -38,7 +38,7 @@ Documento: https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL
 - 03/10/2025  _Bruvera, Melina_ . DOCUMENTACIÓN: Gestión de tareas, backlog y kanban.
 _Diván, Guillermo_ . BACKEND: Actualización de DER, Modelo Relacional y Diagrama de Clases al estado actual (entrega MVP). Generación de Script de creación de base de datos e inserción de Medical_consultations (tomado como enum, representan qué tipo de práctica se da en el turno, ej: atención de urgencia, consulta ambulatoria, radiografía, laboratorio, etc). División en carpetas "Models", "Services", "DAO" y "Presentation". Creación del .env template. DOCUMENTACIÓN: Actualización de wiki, backlog y kanban.
 
-- 05/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificación de IEE830 para incluir detalles de Sprint 1 y 2. Modificación de Readme para incluir consideraciones del backend. Actualización de backlog (excel). 
+- 05/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificación de IEE830 para incluir detalles de Sprint 1 y 2. Modificación de Readme para incluir consideraciones del backend. Actualización de backlog (excel). BACKEND: Modificación del menú y otras clases para recibir nuevos atributos para doctor.  Creación de clases Doctor y Availability (disponibilidad), necesarias para solicitar turno posteriormente. Creación de enums Days y Timeframe, para volver más estandarizado el proceso de selección de disponibilidad. Creación de método "add availability" en el service y dao correspondiente a Availability. Modificación de método "register"(service y dao de User).
 
 ---
 
