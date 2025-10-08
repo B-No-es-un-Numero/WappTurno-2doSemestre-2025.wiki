@@ -32,6 +32,10 @@ Sprint #2
 ## Historias de usuario (sprint backlog):
 [Documento](https://docs.google.com/spreadsheets/d/1-LDxfTTfdwKR-7SeenErJgCyiU7HL8lH/edit?gid=38303023#gid=38303023)
 
+## Despliegue de frontend:
+[Sitio web](https://b-no-es-un-numero.github.io/WappTurno-2doSemestre-2025/frontend/index.html)
+
+
 ---
 
 ## Registros de dailies de la sprint:
@@ -40,7 +44,9 @@ _Diván, Guillermo_ . BACKEND: Actualización de DER, Modelo Relacional y Diagra
 
 - 05/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Modificación de IEE830 para incluir detalles de Sprint 1 y 2. Modificación de Readme para incluir consideraciones del backend. Actualización de backlog (excel). 
 
-- 06/10/2025 _Diván, Guillermo_ . BACKEND: Modificación del menú y otras clases para recibir nuevos atributos para doctor.  Creación de clases Doctor y Availability (disponibilidad), necesarias para solicitar turno posteriormente. Creación de enums Days y Timeframe, para volver más estandarizado el proceso de selección de disponibilidad. Creación de método "add availability" en el service y dao correspondiente a Availability. Modificación de método "register"(service y dao de User).
+- 06/10/2025 _Diván, Guillermo_ . BACKEND: Modificación del menú y otras clases para recibir nuevos atributos para doctor.  Creación de clases Doctor y Availability (disponibilidad), necesarias para solicitar turno posteriormente. Creación de enums Days y Timeframe, para volver más estandarizado el proceso de selección de disponibilidad. Creación de método "add availability" en el service y dao correspondiente a Availability. Modificación de método "register"(service y dao de User). <br/>
+_Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-numero.github.io/WappTurno-2doSemestre-2025/frontend/index.html)
+
 
 ---
 
