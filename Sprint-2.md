@@ -47,6 +47,9 @@ _Diván, Guillermo_ . BACKEND: Actualización de DER, Modelo Relacional y Diagra
 - 06/10/2025 _Diván, Guillermo_ . BACKEND: Modificación del menú y otras clases para recibir nuevos atributos para doctor.  Creación de clases Doctor y Availability (disponibilidad), necesarias para solicitar turno posteriormente. Creación de enums Days y Timeframe, para volver más estandarizado el proceso de selección de disponibilidad. Creación de método "add availability" en el service y dao correspondiente a Availability. Modificación de método "register"(service y dao de User). <br/>
 _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-numero.github.io/WappTurno-2doSemestre-2025/frontend/index.html)
 
+- 09/10/2025 _Diván, Guillermo_ . BACKEND: Ajustes menores a Turno (entidad, service y DAO). Creación de métodos "Get_appointment_by_id" (privado) y "get_all_appointments_by_user_id" (público).
+
+- 10/10/2025 _Diván, Guillermo_ . BACKEND: Finalización de validaciones de turnos con 'Availability' del doctor y corrección de query para evitar solapar con otros turnos. Refactor al Menú (división en Menu.py para register/login y luego redirección a Patient_menu.py, Doctor_menu.py, Admin_menu.py según corresponda, con Base_user_menu.py para incluir las opciones disponibles para todos los roles). 
 
 ---
 
