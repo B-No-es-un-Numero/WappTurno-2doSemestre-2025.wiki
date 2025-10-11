@@ -61,10 +61,16 @@ _Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend).
 ---
 
 ## Sprint Review
+Durante este sprint se consolidó la estructura del proyecto y se completaron las funcionalidades principales de backend y frontend. En backend se implementaron las entidades y servicios vinculados a disponibilidad médica y turnos, junto con validaciones y refactors que mejoraron la organización del código (DAO, clara separación por roles, corrección de queries, así como la estructura de carpetas). En frontend se desplegó el sitio y se completaron las pantallas pendientes, aplicando los ajustes derivados de las correcciones del sprint anterior.
+
+Se actualizaron diagramas, backlog, wiki y documentación general (IEEE830, README), además de registrarse los avances en video. Los objetivos definidos se cumplieron en su totalidad, mostrando un incremento funcional claro y alineado con el roadmap.
 
 Enlace a la review de backend [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
 
 
 ## Sprint Retrospective
+El cambio de roles permitió una distribución más equilibrada de tareas y una mejor comprensión del sistema en su conjunto. El equipo destacó la efectividad del patrón DAO y la aplicación de INVEST y SMART, que aportaron mayor claridad y trazabilidad a las historias de usuario.
+
+Como puntos de mejora, se acordó reforzar la validación temprana de requerimientos y mantener un control más uniforme de los commits. El sprint evidenció un avance en la madurez técnica y organizativa del equipo, consolidando bases sólidas para las próximas iteraciones.
 
 
