@@ -53,6 +53,11 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 
 - 10/10/2025 _Diván, Guillermo_ . BACKEND: Finalización de validaciones de turnos con 'Availability' del doctor y corrección de query para evitar solapar con otros turnos. Refactor al Menú (división en Menu.py para register/login y luego redirección a Patient_menu.py, Doctor_menu.py, Admin_menu.py según corresponda, con Base_user_menu.py para incluir las opciones disponibles para todos los roles). 
 
+- 11/10/2025 _Diván, Guillermo_ . BACKEND: Refactor y bugfixing a métodos 'Appointment' desde los diversos menúes, corrigiendo consultas sql y volviendo más legible en consola. DOCUMENTACIÓN: Grabación y edición del video de Review (backend).
+_Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend).
+
+- 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog y IEEE830.
+
 ---
 
 ## Sprint Review
