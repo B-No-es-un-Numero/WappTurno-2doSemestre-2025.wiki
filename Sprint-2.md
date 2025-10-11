@@ -57,6 +57,8 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 
 ## Sprint Review
 
+Enlace a la review de backend [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
+
 
 ## Sprint Retrospective
 
