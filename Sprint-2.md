@@ -49,7 +49,7 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 
 - 07/10/2025 _Diván, Guillermo_ . BACKEND: Creación de métodos de lectura, edición y eliminación de Disponibilidad para el doctor.
 
-- 09/10/2025 _Diván, Guillermo_ . BACKEND: Ajustes menores a Turno (entidad, service y DAO). Creación de métodos "Get_appointment_by_id" (privado) y "get_all_appointments_by_user_id" (público).
+- 09/10/2025 _Diván, Guillermo_ . BACKEND: Ajustes menores a Turno (entidad, service y DAO). Creación de métodos "Get_appointment_by_id" (privado) y "get_all_appointments_by_user_id" (público). _Galiño_Alvaro_ . FRONTEND: Se completaron las tareas de Comunicación, creando y validando el formulario de contacto con JavaScript para asegurar campos obligatorios y formato de email. Se configuró exitosamente el envío de mensajes a la casilla del grupo usando el servicio FormSubmit.co, verificando la recepción de correos con mensajes de confirmación.
 
 - 10/10/2025 _Diván, Guillermo_ . BACKEND: Finalización de validaciones de turnos con 'Availability' del doctor y corrección de query para evitar solapar con otros turnos. Refactor al Menú (división en Menu.py para register/login y luego redirección a Patient_menu.py, Doctor_menu.py, Admin_menu.py según corresponda, con Base_user_menu.py para incluir las opciones disponibles para todos los roles). 
 
