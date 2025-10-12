@@ -56,7 +56,7 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 - 11/10/2025 _Diván, Guillermo_ . BACKEND: Refactor y bugfixing a métodos 'Appointment' desde los diversos menúes, corrigiendo consultas sql y volviendo más legible en consola. DOCUMENTACIÓN: Grabación y edición del video de Review (backend).
 _Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend).
 
-- 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog y IEEE830.
+- 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog. IEEE830, DER y Diagrama de clases.
 
 ---
 
