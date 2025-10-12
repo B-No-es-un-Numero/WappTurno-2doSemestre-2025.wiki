@@ -65,7 +65,7 @@ Durante este sprint se consolidó la estructura del proyecto y se completaron la
 
 Se actualizaron diagramas, backlog, wiki y documentación general (IEEE830, README), además de registrarse los avances en video. Los objetivos definidos se cumplieron en su totalidad, mostrando un incremento funcional claro y alineado con el roadmap.
 
-Enlace a la review de backend [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
+Enlace a la review de backend (Proyecto Integrador) [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
 
 Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
 
