@@ -54,7 +54,7 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 - 10/10/2025 _Diván, Guillermo_ . BACKEND: Finalización de validaciones de turnos con 'Availability' del doctor y corrección de query para evitar solapar con otros turnos. Refactor al Menú (división en Menu.py para register/login y luego redirección a Patient_menu.py, Doctor_menu.py, Admin_menu.py según corresponda, con Base_user_menu.py para incluir las opciones disponibles para todos los roles). 
 
 - 11/10/2025 _Diván, Guillermo_ . BACKEND: Refactor y bugfixing a métodos 'Appointment' desde los diversos menúes, corrigiendo consultas sql y volviendo más legible en consola. DOCUMENTACIÓN: Grabación y edición del video de Review (backend).
-_Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend).
+_Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend). _Galiño_Alvaro_ . FRONTEND:Se completó la auditoría Lighthouse en todas las páginas del proyecto, logrando un estándar de 100% en SEO y ≥90% en Accesibilidad. Se corrigieron los problemas de contraste de color (estandarizando a text-body), se implementaron las meta-descripciones y se aseguraron los enlaces rastreables para la indexación. 
 
 - 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog. IEEE830, DER y Diagrama de clases.
 
