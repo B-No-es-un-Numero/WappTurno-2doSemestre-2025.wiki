@@ -67,6 +67,7 @@ Se actualizaron diagramas, backlog, wiki y documentación general (IEEE830, READ
 
 Enlace a la review de backend [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
 
+Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
 
 ## Sprint Retrospective
 El cambio de roles permitió una distribución más equilibrada de tareas y una mejor comprensión del sistema en su conjunto. El equipo destacó la efectividad del patrón DAO y la aplicación de INVEST y SMART, que aportaron mayor claridad y trazabilidad a las historias de usuario.
