@@ -61,13 +61,14 @@ _Bruvera, Melina_ . FRONTEND: Despliegue del sitio [aquí](https://b-no-es-un-nu
 _Natale, Gabriel_. FRONTEND: FR-006 Se diseñó e incorporó el favicon al proyecto con el objetivo de reforzar la identidad visual de la marca y mantener coherencia en la presentación del sitio en navegadores y pestañas. El sitio ahora presenta un favicon visible y funcional en todas sus páginas, mejorando la identidad visual y la coherencia de la interfaz del proyecto. FR-008 Se implementó el formulario de registro de usuario con campos obligatorios y validaciones tanto en HTML5 como en JavaScript, garantizando la correcta recolección de datos y una experiencia visual limpia mediante Bootstrap. Inclusión del atributo method="get" en la etiqueta "form" para visualizar los datos de registro en la URL. _Romero, Joaquín_ . BACKEND: Finalización de métodos para apointment, service y dao. Modificación del menú para dejarlo funcional. 
 
 - 11/10/2025 _Diván, Guillermo_ . BACKEND: Refactor y bugfixing a métodos 'Appointment' desde los diversos menúes, corrigiendo consultas sql y volviendo más legible en consola. DOCUMENTACIÓN: Grabación y edición del video de Review (backend).
-_Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend). _Galiño_Alvaro_ . FRONTEND:Se completó la auditoría Lighthouse en todas las páginas del proyecto, logrando un estándar de 100% en SEO y ≥90% en Accesibilidad. Se corrigieron los problemas de contraste de color (estandarizando a text-body), se implementaron las meta-descripciones y se aseguraron los enlaces rastreables para la indexación. 
+_Galiño_Alvaro_ . FRONTEND: Se completó la auditoría Lighthouse en todas las páginas del proyecto, logrando un estándar de 100% en SEO y ≥90% en Accesibilidad. Se corrigieron los problemas de contraste de color (estandarizando a text-body), se implementaron las meta-descripciones y se aseguraron los enlaces rastreables para la indexación. 
 
-- 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog. IEEE830, DER y Diagrama de clases.<br>
+- 12/10/2025 Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de DER y Diagrama de clases.<br/>
+_Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend).<br/>
 _Natale, Gabriel_. FRONTEND: FR-009 Se realizó una revisión de calidad del código HTML mediante los validadores de W3C, corrigiendo errores de estructura y atributos no válidos para asegurar la compatibilidad y accesibilidad del sitio. Se garantiza el cumplimiento de buenas prácticas de accesibilidad y compatibilidad entre navegadores. 
 
-
-- 13/10/2025 _Bruvera, Melina_ . Desarrollo de la pantalla QUIENES SOMOS. Modificaciones en varios archivos de la aplicación para mejorar la experiencia de usuario y la calidad del código.
+- 13/10/2025 _Bruvera, Melina_ . Desarrollo de la pantalla QUIENES SOMOS. Modificaciones en varios archivos de la aplicación para mejorar la experiencia de usuario y la calidad del código. <br/>
+_Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de Wiki, Readme, Backlog y IEEE830. Entrega final.
 ---
 
 ## Sprint Review
