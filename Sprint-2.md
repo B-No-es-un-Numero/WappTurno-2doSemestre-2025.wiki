@@ -35,6 +35,10 @@ Sprint #2
 ## Despliegue de frontend:
 [Sitio web](https://b-no-es-un-numero.github.io/WappTurno-2doSemestre-2025/frontend/index.html)
 
+Credenciales hardcoded para iniciar sesión:
+Email: turno@admin.com
+Contraseña: T12345
+
 
 ---
 
