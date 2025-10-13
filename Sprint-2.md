@@ -80,7 +80,7 @@ Enlace a la review de backend (Proyecto Integrador) [aquí](https://drive.google
 
 Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
 
-Enlace a la review de frontend(Proyecto Integrador) [aquí](https://drive.google.com/file/d/1WpDTPw-bcgFEjaIfBHMZxvfksSJpoGq_/view?usp=sharing)
+Enlace a la review de frontend(Proyecto Integrador) [aquí](https://drive.google.com/file/d/1HcNuShix0kMNh4s_k2GI36R3vpEQn_G6/view?usp=sharing)
 
 Enlace a la review TÉCNICA de frontend(Fullstack) [aquí](https://drive.google.com/file/d/1U17alSVpGTOPljSiwgrWcDd_Rnry5U6A/view?usp=sharing)
 
