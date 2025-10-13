@@ -58,6 +58,8 @@ _Bruvera, Melina_ . DOCUMENTACIÓN: Grabación del video de Review (frontend). _
 
 - 12/10/2025 _Diván, Guillermo_ . DOCUMENTACIÓN: Edición del video de Review (frontend). Actualización de DER, Diagrama de clases, Diagrama de casos de uso y Modelo relacional. Actualización de Wiki, Backlog. IEEE830, DER y Diagrama de clases.
 
+
+- 13/10/2025 _Bruvera, Melina_ . Desarrollo de la pantalla QUIENES SOMOS. Modificaciones en varios archivos de la aplicación para mejorar la experiencia de usuario y la calidad del código.
 ---
 
 ## Sprint Review
@@ -68,6 +70,10 @@ Se actualizaron diagramas, backlog, wiki y documentación general (IEEE830, READ
 Enlace a la review de backend (Proyecto Integrador) [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
 
 Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
+
+Enlace a la review de frontend(Proyecto Integrador) [aquí](https://drive.google.com/file/d/1WpDTPw-bcgFEjaIfBHMZxvfksSJpoGq_/view?usp=sharing)
+
+Enlace a la review TÉCNICA de frontend(Fullstack) [aquí](https://drive.google.com/file/d/1U17alSVpGTOPljSiwgrWcDd_Rnry5U6A/view?usp=sharing)
 
 ## Sprint Retrospective
 El cambio de roles permitió una distribución más equilibrada de tareas y una mejor comprensión del sistema en su conjunto. El equipo destacó la efectividad del patrón DAO y la aplicación de INVEST y SMART, que aportaron mayor claridad y trazabilidad a las historias de usuario.
