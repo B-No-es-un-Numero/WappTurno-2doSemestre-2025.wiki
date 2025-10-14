@@ -82,7 +82,7 @@ Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.
 
 Enlace a la review de frontend(Proyecto Integrador) [aquí](https://drive.google.com/file/d/1HcNuShix0kMNh4s_k2GI36R3vpEQn_G6/view?usp=sharing)
 
-Enlace a la review TÉCNICA de frontend(Fullstack) [aquí](https://drive.google.com/file/d/1U17alSVpGTOPljSiwgrWcDd_Rnry5U6A/view?usp=sharing)
+Enlace a la review TÉCNICA de frontend(Fullstack) [aquí](https://drive.google.com/file/d/1-7Z6v019xwAxUi75q0kwfFWe0BMjY9te/view?usp=sharing)
 
 ## Sprint Retrospective
 El cambio de roles permitió una distribución más equilibrada de tareas y una mejor comprensión del sistema en su conjunto. El equipo destacó la efectividad del patrón DAO y la aplicación de INVEST y SMART, que aportaron mayor claridad y trazabilidad a las historias de usuario.
