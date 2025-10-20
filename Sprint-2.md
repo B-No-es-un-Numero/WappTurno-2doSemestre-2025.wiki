@@ -76,13 +76,18 @@ Durante este sprint se consolidó la estructura del proyecto y se completaron la
 
 Se actualizaron diagramas, backlog, wiki y documentación general (IEEE830, README), además de registrarse los avances en video. Los objetivos definidos se cumplieron en su totalidad, mostrando un incremento funcional claro y alineado con el roadmap.
 
-Enlace a la review de backend (Proyecto Integrador) [aquí](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
+Módulo Fullstack:<br/>
+ - [ABP](https://docs.google.com/document/d/14IV-gX9AMLx8Jbk3T82Mj5DTBeqaFAYV) 
+ - [Poster](https://www.canva.com/design/DAG10ed_jRY/b_qxnKUpJ9tRwM-ZmCFp5Q/view?utm_content=DAG10ed_jRY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb92ca825e8)<br/>
+ - [Video review Frontend, técnica](https://drive.google.com/file/d/1-7Z6v019xwAxUi75q0kwfFWe0BMjY9te/view?usp=sharing)
+ - [Video review Backend, técnica](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
 
-Enlace a la review TÉCNICA de backend (Fullstack) [aquí](https://drive.google.com/file/d/1bJ_KxxLDn-xFhy9kEuqof2VNY4IHjrGv/view?usp=sharing)
+Proyecto I:<br/>
+ - [ABP](https://docs.google.com/document/d/13a6d48HwrbjjGVC995F111JGh8u15Mqn) 
+ - [Poster](https://www.canva.com/design/DAG106Ecp2Y/7t3h1UNvKga_nYifrMShKA/view?utm_content=DAG106Ecp2Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h461709d147)
+ - [Video review Frontend](https://drive.google.com/file/d/1HcNuShix0kMNh4s_k2GI36R3vpEQn_G6/view?usp=sharing)
+ - [Video review Backend](https://drive.google.com/file/d/1hcPmNB0fTHZ1irTvmRkRc6RARHiQQKY6/view?usp=sharing)
 
-Enlace a la review de frontend(Proyecto Integrador) [aquí](https://drive.google.com/file/d/1HcNuShix0kMNh4s_k2GI36R3vpEQn_G6/view?usp=sharing)
-
-Enlace a la review TÉCNICA de frontend(Fullstack) [aquí](https://drive.google.com/file/d/1-7Z6v019xwAxUi75q0kwfFWe0BMjY9te/view?usp=sharing)
 
 ## Sprint Retrospective
 El cambio de roles permitió una distribución más equilibrada de tareas y una mejor comprensión del sistema en su conjunto. El equipo destacó la efectividad del patrón DAO y la aplicación de INVEST y SMART, que aportaron mayor claridad y trazabilidad a las historias de usuario.
